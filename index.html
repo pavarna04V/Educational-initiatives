@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mars Rover Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mars Rover Simulation</h1>
+    <div id="grid"></div>
+    <div>
+        <button onclick="sendCommand('M')">Move</button>
+        <button onclick="sendCommand('L')">Turn Left</button>
+        <button onclick="sendCommand('R')">Turn Right</button>
+        <button onclick="resetRover()">Reset</button>
+    </div>
+    <p id="status"></p>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
